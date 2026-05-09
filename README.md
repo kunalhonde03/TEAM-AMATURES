@@ -140,17 +140,7 @@ python deploy_contract.py
 
 ---
 
-## 👥 Team Roles
 
-| Role | Member | Ownership |
-|------|--------|-----------|
-| Root & Infrastructure | Abhishek Funde & Aayan tamboli | `.gitignore`, `.env.example`, `README.md`, `docker-compose.yml` |
-| Backend Architect | Aditya Gavane | `backend/main.py`, `backend/database.py`, `backend/core/`, `scripts/` |
-| AI Analyst | Aayan Tamboli | `backend/agent/forensic_agent.py`, `backend/tasks.py` |
-| Web3 Enforcer | Aditya Gavane | `contracts/ThirdEyeGuardian.sol`, `frontend/src/hooks/useShield.ts` |
-| UI/Viz Designer | Abhishek Funde | `frontend/src/components/`, `frontend/src/pages/Dashboard.tsx` |
-
----
 
 ## 🔐 Security Model
 
