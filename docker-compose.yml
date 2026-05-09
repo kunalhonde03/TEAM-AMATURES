@@ -1,0 +1,29 @@
+version: '3.9'
+
+services:
+  neo4j:
+    image: neo4j:5.13.0
+    container_name: third_eye_neo4j
+    ports:
+      - '7474:7474'
+      - '7687:7687'
+    environment:
+      NEO4J_AUTH: 'neo4j/password'
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+      - neo4j_import:/var/lib/neo4j/import
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.2-alpine
+    container_name: third_eye_redis
+    ports:
+      - '6379:6379'
+    command: ['redis-server', '--save', '', '--appendonly', 'no']
+    restart: unless-stopped
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
+  neo4j_import:
